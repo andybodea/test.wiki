@@ -1,1 +1,1 @@
-Page is Home, Action is edited, Event Type is gollum.j
+Page is Home, Action is edited, Event Type is gollum.
